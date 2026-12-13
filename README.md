@@ -50,7 +50,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | BizzarePulp | https://github.com/gratefulllyivory/bizarrepulp | https://github.com/cardano-devx-hackathon/gratefulllyivory__bizarrepulp | 3275755e4f76 | submission/3275755e4f76 | archived |  |
 | Blas Antonio Zamora | https://github.com/blastonyz/vxfy | https://github.com/cardano-devx-hackathon/blastonyz__vxfy | 09636496310f | submission/09636496310f | archived |  |
 | BlasTrivi | https://github.com/blastrivi/hackaton-cardano | https://github.com/cardano-devx-hackathon/blastrivi__hackaton-cardano | 73c9af43af5b | submission/73c9af43af5b | archived |  |
-| Blessings Wanjiku | https://github.com/nosh-thee-techy/pamoja-pay | https://github.com/cardano-devx-hackathon/nosh-thee-techy__pamoja-pay | c3d815be8c2a |  | failed |  |
+| Blessings Wanjiku | https://github.com/nosh-thee-techy/pamoja-pay | https://github.com/cardano-devx-hackathon/nosh-thee-techy__pamoja-pay | c3d815be8c2a | submission/c3d815be8c2a | archived |  |
 | Blockprint | https://github.com/blockprintio/ziklag | https://github.com/cardano-devx-hackathon/blockprintio__ziklag | 85031e670289 | submission/85031e670289 | archived |  |
 | Bold Devs | https://github.com/ayorex11/slowdrop | https://github.com/cardano-devx-hackathon/ayorex11__slowdrop | e9199cebe5f9 | submission/e9199cebe5f9 | archived |  |
 | Bollard | https://github.com/kunal-drall/bollard-cardano | https://github.com/cardano-devx-hackathon/kunal-drall__bollard-cardano | fb7594892eb1 | submission/fb7594892eb1 | archived |  |
@@ -120,7 +120,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | g256 | https://github.com/gastong256/k0ngo | https://github.com/cardano-devx-hackathon/gastong256__k0ngo | 1f715f90b07f | submission/1f715f90b07f | archived |  |
 | Gameya Vault | https://github.com/ahmedalsharqwi2-gif/gameya-vault-cardano | https://github.com/cardano-devx-hackathon/ahmedalsharqwi2-gif__gameya-vault-cardano | 9fb39cd97799 | submission/9fb39cd97799 | archived |  |
 | Garasi Gerobak | https://github.com/ipan8/cardano-loyalty-points | https://github.com/cardano-devx-hackathon/ipan8__cardano-loyalty-points | f77e028a7115 | submission/f77e028a7115 | archived |  |
-| Genesis | https://github.com/olisehgenesis/bloomfi | https://github.com/cardano-devx-hackathon/olisehgenesis__bloomfi | 28acc9a68400 |  | failed |  |
+| Genesis | https://github.com/olisehgenesis/bloomfi | https://github.com/cardano-devx-hackathon/olisehgenesis__bloomfi | 28acc9a68400 | submission/28acc9a68400 | archived |  |
 | GetVeltrix | https://github.com/esis8/hackaton-hold-and-sold | https://github.com/cardano-devx-hackathon/esis8__hackaton-hold-and-sold | 3269bb774688 | submission/3269bb774688 | archived |  |
 | Gisele | https://github.com/giselerodriguez/grantflow | https://github.com/cardano-devx-hackathon/giselerodriguez__grantflow | 1871c3634f86 | submission/1871c3634f86 | archived |  |
 | Gonza Pedraza | https://github.com/gonza28fq/dos-llaves | https://github.com/cardano-devx-hackathon/gonza28fq__dos-llaves | 0f5bf143ba43 | submission/0f5bf143ba43 | archived |  |
@@ -147,7 +147,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | JujurPad | https://github.com/uwihz35/jujurpad | https://github.com/cardano-devx-hackathon/uwihz35__jujurpad | 5a1d652aa8de | submission/5a1d652aa8de | archived |  |
 | Julio | https://github.com/jduhalde/devex-hackathon-julio | https://github.com/cardano-devx-hackathon/jduhalde__devex-hackathon-julio | 9ab9df80ba18 | submission/9ab9df80ba18 | archived |  |
 | Jumcee | https://github.com/jumcee/cardano-defi-lab | https://github.com/cardano-devx-hackathon/jumcee__cardano-defi-lab | 84501b1d378c | submission/84501b1d378c | archived |  |
-| Kairos-Devs | https://github.com/thedev111/leash | https://github.com/cardano-devx-hackathon/thedev111__leash | d46bc04714f1 |  | failed |  |
+| Kairos-Devs | https://github.com/thedev111/leash | https://github.com/cardano-devx-hackathon/thedev111__leash | d46bc04714f1 | submission/d46bc04714f1 | archived |  |
 | Kensho | https://github.com/edtripodi/cardano-vested-drops | https://github.com/cardano-devx-hackathon/edtripodi__cardano-vested-drops | 0f75117806b4 | submission/0f75117806b4 | archived |  |
 | Kerjaescrow | https://github.com/lembang78/kerja-escrow | https://github.com/cardano-devx-hackathon/lembang78__kerja-escrow | 0d978895cb79 | submission/0d978895cb79 | archived |  |
 | Khoom | https://github.com/albertorizzi/khoom | https://github.com/cardano-devx-hackathon/albertorizzi__khoom | 25792f036e41 | submission/25792f036e41 | archived |  |
@@ -178,7 +178,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | Mandate | https://github.com/psraghothamrao8/mandate | https://github.com/cardano-devx-hackathon/psraghothamrao8__mandate | 4a9c5d17d625 | submission/4a9c5d17d625 | archived |  |
 | MANDATE | https://github.com/ty45-cyber/mandate | https://github.com/cardano-devx-hackathon/ty45-cyber__mandate | 6ecbe67fa92c | submission/6ecbe67fa92c | archived |  |
 | Mandate Wallet | https://github.com/georgeonweb3/mandate-cardano | https://github.com/cardano-devx-hackathon/georgeonweb3__mandate-cardano | 0d24b44ee312 | submission/0d24b44ee312 | archived |  |
-| Mandrake Team | https://github.com/beniciodonata/milestone-escrow-protocol | https://github.com/cardano-devx-hackathon/beniciodonata__milestone-escrow-protocol | 8789003235f6 |  | failed |  |
+| Mandrake Team | https://github.com/beniciodonata/milestone-escrow-protocol | https://github.com/cardano-devx-hackathon/beniciodonata__milestone-escrow-protocol | 8789003235f6 | submission/8789003235f6 | archived |  |
 | Marea | https://github.com/tomasgarro/treasury-agent | https://github.com/cardano-devx-hackathon/tomasgarro__treasury-agent | 7e8bf289d45d | submission/7e8bf289d45d | archived |  |
 | Mas Boy | https://github.com/masboyalexandria/vestpay-cardano | https://github.com/cardano-devx-hackathon/masboyalexandria__vestpay-cardano | 2344680520fa | submission/2344680520fa | archived |  |
 | Matrix CR Studio | https://github.com/pabl0ramirez/pq-treasury | https://github.com/cardano-devx-hackathon/pabl0ramirez__pq-treasury | f08ff76a499c | submission/f08ff76a499c | archived |  |
@@ -191,7 +191,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | MightyMoose | https://github.com/newman5/tip-me-in-ada | https://github.com/cardano-devx-hackathon/newman5__tip-me-in-ada | ed21fb635c81 | submission/ed21fb635c81 | archived |  |
 | Milestone Escrow | https://github.com/skylord1222a/cardano-milestone-escrow | https://github.com/cardano-devx-hackathon/skylord1222a__cardano-milestone-escrow | d19132dafde7 | submission/d19132dafde7 | archived |  |
 | Moiety | https://github.com/rayyer220/moiety | https://github.com/cardano-devx-hackathon/rayyer220__moiety | 2b1eaf49d5f4 | submission/2b1eaf49d5f4 | archived |  |
-| moonrocks | https://github.com/mickwd/moonrocks | https://github.com/cardano-devx-hackathon/mickwd__moonrocks | 21ee54457cc3 |  | failed |  |
+| moonrocks | https://github.com/mickwd/moonrocks | https://github.com/cardano-devx-hackathon/mickwd__moonrocks | 21ee54457cc3 | submission/21ee54457cc3 | archived |  |
 | NASC.DEV | https://github.com/nicosagas1/cronk_nasc | https://github.com/cardano-devx-hackathon/nicosagas1__cronk_nasc | e6f9fbf5e712 | submission/e6f9fbf5e712 | archived |  |
 | Nazarick | https://github.com/theeurbanlegend/nazarick | https://github.com/cardano-devx-hackathon/theeurbanlegend__nazarick | 88c6d21a078a | submission/88c6d21a078a | archived |  |
 | Ndiuel | https://github.com/ndiuel/tradewars | https://github.com/cardano-devx-hackathon/ndiuel__tradewars | 9e315d001de4 | submission/9e315d001de4 | archived |  |
@@ -244,14 +244,14 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | Saharsh | https://github.com/itssaharsh/keel | https://github.com/cardano-devx-hackathon/itssaharsh__keel | e3c5eb52de11 | submission/e3c5eb52de11 | archived |  |
 | sandflux | https://github.com/juicewrld998/sandflux | https://github.com/cardano-devx-hackathon/juicewrld998__sandflux | 67d5762163e5 | submission/67d5762163e5 | archived |  |
 | scf7 | https://github.com/zeinrefo-code/bayaraman | https://github.com/cardano-devx-hackathon/zeinrefo-code__bayaraman | 0377f76265c7 | submission/0377f76265c7 | archived |  |
-| Scriven | https://github.com/austinchris1/scriven | https://github.com/cardano-devx-hackathon/austinchris1__scriven | 39683b6ad359 |  | failed |  |
+| Scriven | https://github.com/austinchris1/scriven | https://github.com/cardano-devx-hackathon/austinchris1__scriven | 39683b6ad359 | submission/39683b6ad359 | archived |  |
 | Seatlock | https://github.com/seatlock-cardano/seatlock | https://github.com/cardano-devx-hackathon/seatlock-cardano__seatlock | c9c0f4bb56de | submission/c9c0f4bb56de | archived |  |
 | sentryRX | https://github.com/renzoruiz98/sentry-rewards | https://github.com/cardano-devx-hackathon/renzoruiz98__sentry-rewards | 02649e25addf | submission/02649e25addf | archived |  |
-| shank,linoxbt | https://github.com/shanks-btc/tranche | https://github.com/cardano-devx-hackathon/shanks-btc__tranche | a0f288a6cb8f |  | failed |  |
+| shank,linoxbt | https://github.com/shanks-btc/tranche | https://github.com/cardano-devx-hackathon/shanks-btc__tranche | a0f288a6cb8f | submission/a0f288a6cb8f | archived |  |
 | silentproofzk | https://github.com/saipavan05/devx-2026 | https://github.com/cardano-devx-hackathon/saipavan05__devx-2026 | 840f1d0d0f79 | submission/840f1d0d0f79 | archived |  |
 | silvano puccini | https://github.com/silvanopuccini/contractstage | https://github.com/cardano-devx-hackathon/silvanopuccini__contractstage | aecdc6f30de3 | submission/aecdc6f30de3 | archived |  |
 | Sincrodev | https://github.com/walteru/anticipo | https://github.com/cardano-devx-hackathon/walteru__anticipo | 35e77725d64c | submission/35e77725d64c | archived |  |
-| SINGKAL ABADI | https://github.com/xhanny6969/singkal-defi | https://github.com/cardano-devx-hackathon/xhanny6969__singkal-defi | 7c9e2796c1b9 |  | failed |  |
+| SINGKAL ABADI | https://github.com/xhanny6969/singkal-defi | https://github.com/cardano-devx-hackathon/xhanny6969__singkal-defi | 7c9e2796c1b9 | submission/7c9e2796c1b9 | archived |  |
 | Skynet team | https://github.com/ahenao1256/cardano-hackaton-project | https://github.com/cardano-devx-hackathon/ahenao1256__cardano-hackaton-project | 00d1c47f4624 | submission/00d1c47f4624 | archived |  |
 | Sobrevivientes | https://github.com/lorenzoluna31/devex-hackathon2026 | https://github.com/cardano-devx-hackathon/lorenzoluna31__devex-hackathon2026 | 54ca4d29ae26 | submission/54ca4d29ae26 | archived |  |
 | sollworks | https://github.com/josesoll/tanda-rosca | https://github.com/cardano-devx-hackathon/josesoll__tanda-rosca | 75f0954d269b | submission/75f0954d269b | archived |  |
@@ -270,9 +270,9 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | StreamVault | https://github.com/ckk518314-png/streamvault | https://github.com/cardano-devx-hackathon/ckk518314-png__streamvault | ed8f58a0c8b9 | submission/ed8f58a0c8b9 | archived |  |
 | T-ReX Trading | https://github.com/yawok-labs/t-rex-trading | https://github.com/cardano-devx-hackathon/yawok-labs__t-rex-trading | edc3905d1c74 | submission/edc3905d1c74 | archived |  |
 | TailVest | https://github.com/mikeykun477/tailscout-cardano | https://github.com/cardano-devx-hackathon/mikeykun477__tailscout-cardano | ef96f7e09a19 | submission/ef96f7e09a19 | archived |  |
-| Team Asimov | https://github.com/ianonjuguna/asimov-v2 | https://github.com/cardano-devx-hackathon/ianonjuguna__asimov-v2 | 41e861cf97c0 |  | failed |  |
+| Team Asimov | https://github.com/ianonjuguna/asimov-v2 | https://github.com/cardano-devx-hackathon/ianonjuguna__asimov-v2 | 41e861cf97c0 | submission/41e861cf97c0 | archived |  |
 | Team Blox | https://github.com/schmidko/cardano-devx-hackathon-26-team-blox | https://github.com/cardano-devx-hackathon/schmidko__cardano-devx-hackathon-26-team-blox | 81d6a0dc51f7 | submission/81d6a0dc51f7 | archived |  |
-| Team CNFTICON | https://github.com/cjrcoding/alwaystrue-devx-hack | https://github.com/cardano-devx-hackathon/cjrcoding__alwaystrue-devx-hack | 3559c831ba34 |  | failed |  |
+| Team CNFTICON | https://github.com/cjrcoding/alwaystrue-devx-hack | https://github.com/cardano-devx-hackathon/cjrcoding__alwaystrue-devx-hack | 3559c831ba34 | submission/3559c831ba34 | archived |  |
 | Team JAYDEE | https://github.com/yungslaiz53/devexhackthon | https://github.com/cardano-devx-hackathon/yungslaiz53__devexhackthon | 992281836020 | submission/992281836020 | archived |  |
 | team rage | https://github.com/khoragee/mandate | https://github.com/cardano-devx-hackathon/khoragee__mandate | 47acc6564b59 | submission/47acc6564b59 | archived |  |
 | Team Selo | https://github.com/cage4d/selo | https://github.com/cardano-devx-hackathon/cage4d__selo | ef28db20d71c | submission/ef28db20d71c | archived |  |
@@ -293,7 +293,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | Tripwire | https://github.com/bennytimz/tripwire | https://github.com/cardano-devx-hackathon/bennytimz__tripwire | 27e7593316b2 | submission/27e7593316b2 | archived |  |
 | uniSerVity | https://github.com/kkklaugh/stake-to-perk | https://github.com/cardano-devx-hackathon/kkklaugh__stake-to-perk | fafa08e422cc | submission/fafa08e422cc | archived |  |
 | Usance | https://github.com/0xkinno/usance | https://github.com/cardano-devx-hackathon/0xkinno__usance | 80b211c64e42 | submission/80b211c64e42 | archived |  |
-| Vawltline | https://github.com/festusisaac/vawltline | https://github.com/cardano-devx-hackathon/festusisaac__vawltline | 474abb892f51 |  | failed |  |
+| Vawltline | https://github.com/festusisaac/vawltline | https://github.com/cardano-devx-hackathon/festusisaac__vawltline | 474abb892f51 | submission/474abb892f51 | archived |  |
 | Verdict | https://github.com/oojae/verdict | https://github.com/cardano-devx-hackathon/oojae__verdict | c06ab059a19b | submission/c06ab059a19b | archived |  |
 | VestA11y | https://github.com/retrochiptuner/vest-a11y | https://github.com/cardano-devx-hackathon/retrochiptuner__vest-a11y | c9f2271ea90f | submission/c9f2271ea90f | archived |  |
 | vested-rewards | https://github.com/morenacaparros/vested-rewards | https://github.com/cardano-devx-hackathon/morenacaparros__vested-rewards | 09434bc8c13b | submission/09434bc8c13b | archived |  |
