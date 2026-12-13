@@ -25,7 +25,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | AI Financial Firewall | https://github.com/pabmena/ai-financial-firewall | https://github.com/cardano-devx-hackathon/pabmena__ai-financial-firewall | 7ffc92bf77e5 | submission/7ffc92bf77e5 | archived |  |
 | Aire | https://github.com/leandrobenitez1998/aire-rwa | https://github.com/cardano-devx-hackathon/leandrobenitez1998__aire-rwa | 8b1f2f714d8a | submission/8b1f2f714d8a | archived |  |
 | Alejandro Ramirez | https://github.com/alejandroramirez87/elkyno | https://github.com/cardano-devx-hackathon/alejandroramirez87__elkyno | c22129e48aad | submission/c22129e48aad | archived |  |
-| Alexey Fernández Suárez | https://github.com/alexeyfernandezsuarez/traccion | https://github.com/cardano-devx-hackathon/alexeyfernandezsuarez__traccion | 33ff6a7ebab0 |  | failed |  |
+| Alexey Fernández Suárez | https://github.com/alexeyfernandezsuarez/traccion | https://github.com/cardano-devx-hackathon/alexeyfernandezsuarez__traccion | 33ff6a7ebab0 | submission/33ff6a7ebab0 | archived |  |
 | Alfarus | https://github.com/ezealfaro/alfarus-devex | https://github.com/cardano-devx-hackathon/ezealfaro__alfarus-devex | b948a186c004 | submission/b948a186c004 | archived |  |
 | Allowance | https://github.com/ivokoby/allowance | https://github.com/cardano-devx-hackathon/ivokoby__allowance | 044201774a2a | submission/044201774a2a | archived |  |
 | Amanah | https://github.com/windysadega/amanah-escrow | https://github.com/cardano-devx-hackathon/windysadega__amanah-escrow | 516a09ddab8d | submission/516a09ddab8d | archived |  |
@@ -209,7 +209,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | OG2BIT | https://github.com/og2bit001/threshold-treasury | https://github.com/cardano-devx-hackathon/og2bit001__threshold-treasury | 45023a0f6708 | submission/45023a0f6708 | archived |  |
 | Oink-Bunker | https://github.com/aguszinx/oink-bunker | https://github.com/cardano-devx-hackathon/aguszinx__oink-bunker | f7ef9884a81b | submission/f7ef9884a81b | archived |  |
 | Oladokun Olumide | https://github.com/godlydeveloper1/yit | https://github.com/cardano-devx-hackathon/godlydeveloper1__yit | cf9d8e8fc121 | submission/cf9d8e8fc121 | archived |  |
-| One Piece | https://github.com/aaditya1273/capflow | https://github.com/cardano-devx-hackathon/aaditya1273__capflow | 3025ce2d22c5 |  | failed |  |
+| One Piece | https://github.com/aaditya1273/capflow | https://github.com/cardano-devx-hackathon/aaditya1273__capflow | 3025ce2d22c5 | submission/3025ce2d22c5 | archived |  |
 | OriginX Foundation | https://github.com/saladix1414/originx-resonance | https://github.com/cardano-devx-hackathon/saladix1414__originx-resonance | 18e9d5032930 | submission/18e9d5032930 | archived |  |
 | OuroLabs | https://github.com/yashannadate/cardano-devx-defi | https://github.com/cardano-devx-hackathon/yashannadate__cardano-devx-defi | 0cc197839516 | submission/0cc197839516 | archived |  |
 | Pace | https://github.com/tydavid5/pace | https://github.com/cardano-devx-hackathon/tydavid5__pace | 6ca247ab281d | submission/6ca247ab281d | archived |  |

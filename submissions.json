@@ -257,10 +257,10 @@
     "fork_url": "https://github.com/cardano-devx-hackathon/alexeyfernandezsuarez__traccion",
     "is_fork": true,
     "sha": "33ff6a7ebab05f69ac416c2ac3ac0810332392c6",
-    "tag": null,
+    "tag": "submission/33ff6a7ebab0",
     "final_form_ts": "2026-12-12T20:09:23Z",
     "archived_at": "2026-12-13T18:20:31Z",
-    "status": "failed",
+    "status": "archived",
     "warnings": []
   },
   {
@@ -558,7 +558,7 @@
     "is_fork": true,
     "sha": "c3d815be8c2ad41cdfb8f5dde634d5cc57337743",
     "tag": "submission/c3d815be8c2a",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:07:15Z",
     "archived_at": "2026-12-13T20:06:19Z",
     "status": "archived",
     "warnings": []
@@ -642,7 +642,7 @@
     "is_fork": true,
     "sha": "63829ab130baaf7d1999377cdf8bbad010797cb0",
     "tag": "submission/63829ab130ba",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:02:01Z",
     "archived_at": "2026-12-13T19:25:50Z",
     "status": "archived",
     "warnings": []
@@ -774,7 +774,7 @@
     "is_fork": true,
     "sha": "f2de0ab975f4250ca8ca89c1b2dd039cf410a727",
     "tag": "submission/f2de0ab975f4",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:09:21Z",
     "archived_at": "2026-12-13T19:29:27Z",
     "status": "archived",
     "warnings": []
@@ -1158,7 +1158,7 @@
     "is_fork": true,
     "sha": "16399424942b5eac3df24c33312248774a968c1c",
     "tag": "submission/16399424942b",
-    "final_form_ts": "2026-12-13T17:57:52Z",
+    "final_form_ts": "2026-12-13T18:04:48Z",
     "archived_at": "2026-12-13T19:17:01Z",
     "status": "archived",
     "warnings": []
@@ -1364,7 +1364,7 @@
     "is_fork": true,
     "sha": "1f715f90b07f41a8282e8cb5362ee4cbd780dd29",
     "tag": "submission/1f715f90b07f",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:02:25Z",
     "archived_at": "2026-12-13T19:26:38Z",
     "status": "archived",
     "warnings": []
@@ -1412,7 +1412,7 @@
     "is_fork": true,
     "sha": "3269bb774688d6a4fe3c7d91d771cd30db930b70",
     "tag": "submission/3269bb774688",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:06:03Z",
     "archived_at": "2026-12-13T19:23:10Z",
     "status": "archived",
     "warnings": []
@@ -1484,7 +1484,7 @@
     "is_fork": true,
     "sha": "5e1afd086f43be3c98354c3aa05651fbb0d50809",
     "tag": "submission/5e1afd086f43",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:02:54Z",
     "archived_at": "2026-12-13T19:23:42Z",
     "status": "archived",
     "warnings": []
@@ -1592,7 +1592,7 @@
     "is_fork": true,
     "sha": "a1be91586f724c49954c1a3e9901b6d2efd3e0b0",
     "tag": "submission/a1be91586f72",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:05:36Z",
     "archived_at": "2026-12-13T19:21:33Z",
     "status": "archived",
     "warnings": []
@@ -1952,7 +1952,7 @@
     "is_fork": true,
     "sha": "6f55a78cb0d7fb1fa4ec849377dfc012614fc61a",
     "tag": "submission/6f55a78cb0d7",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:09:47Z",
     "archived_at": "2026-12-13T19:19:57Z",
     "status": "archived",
     "warnings": []
@@ -2000,7 +2000,7 @@
     "is_fork": true,
     "sha": "897f91c67a4d06c3f7f52012807e3d3326698578",
     "tag": "submission/897f91c67a4d",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:03:53Z",
     "archived_at": "2026-12-13T19:18:53Z",
     "status": "archived",
     "warnings": []
@@ -2204,7 +2204,7 @@
     "is_fork": true,
     "sha": "675cc2737a87e6e4f2ae4abeb6d7fa2036e028b6",
     "tag": "submission/675cc2737a87",
-    "final_form_ts": "2026-12-13T17:58:56Z",
+    "final_form_ts": "2026-12-13T18:04:47Z",
     "archived_at": "2026-12-13T19:17:41Z",
     "status": "archived",
     "warnings": []
@@ -2467,10 +2467,10 @@
     "fork_url": "https://github.com/cardano-devx-hackathon/aaditya1273__capflow",
     "is_fork": true,
     "sha": "3025ce2d22c5c8577c2282b39bdc5237c775f7ae",
-    "tag": null,
+    "tag": "submission/3025ce2d22c5",
     "final_form_ts": null,
     "archived_at": "2026-12-13T19:23:02Z",
-    "status": "failed",
+    "status": "archived",
     "warnings": []
   },
   {
@@ -2732,7 +2732,7 @@
     "is_fork": true,
     "sha": "fe794aeffe0f797801dca9542ed2b65e8e2dbb2e",
     "tag": "submission/fe794aeffe0f",
-    "final_form_ts": "2026-12-13T17:56:47Z",
+    "final_form_ts": "2026-12-13T18:01:44Z",
     "archived_at": "2026-12-13T19:16:53Z",
     "status": "archived",
     "warnings": []
@@ -2804,7 +2804,7 @@
     "is_fork": true,
     "sha": "d590bf6230b3df0d2fb0d7d2cde5489d3f14feab",
     "tag": "submission/d590bf6230b3",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:03:57Z",
     "archived_at": "2026-12-13T19:24:30Z",
     "status": "archived",
     "warnings": []
@@ -2924,7 +2924,7 @@
     "is_fork": true,
     "sha": "a0f288a6cb8f1d3c518e5489ca3f3199763c989e",
     "tag": "submission/a0f288a6cb8f",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:06:28Z",
     "archived_at": "2026-12-13T20:06:03Z",
     "status": "archived",
     "warnings": []
@@ -3296,7 +3296,7 @@
     "is_fork": true,
     "sha": "9da0551fab9a957603328916dd639f23915c4e6a",
     "tag": "submission/9da0551fab9a",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:02:49Z",
     "archived_at": "2026-12-13T19:26:22Z",
     "status": "archived",
     "warnings": []
