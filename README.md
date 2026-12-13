@@ -6,6 +6,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 |---|---|---|---|---|---|---|
 | +Vibes | https://github.com/josephcescobar/cashier | https://github.com/cardano-devx-hackathon/josephcescobar__cashier | 27e65c711294 | submission/27e65c711294 | archived |  |
 | . The Team . | https://github.com/facutk/cardano-pluribus | https://github.com/cardano-devx-hackathon/facutk__cardano-pluribus | 2d4c143d68f3 | submission/2d4c143d68f3 | archived |  |
+| 0x21 | https://github.com/manoranjith-shankar/cardano-hackathon | https://github.com/cardano-devx-hackathon/manoranjith-shankar__cardano-hackathon | 14a30bad3e96 | submission/14a30bad3e96 | archived |  |
 | 0xAvelin | https://github.com/kangpenyet3/cardano-vesting | https://github.com/cardano-devx-hackathon/kangpenyet3__cardano-vesting | a29bc9234bf2 | submission/a29bc9234bf2 | archived |  |
 | 0xMogul | https://github.com/zhanghaozhi001/cardano-devx | https://github.com/cardano-devx-hackathon/zhanghaozhi001__cardano-devx | 26862cd22837 | submission/26862cd22837 | archived |  |
 | 1Devz | https://github.com/hynuwa/devex-hack | https://github.com/cardano-devx-hackathon/hynuwa__devex-hack | f1ce23e6288c | submission/f1ce23e6288c | archived |  |
@@ -238,6 +239,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | Rizal Arkana | https://github.com/rizalarkana77/nusantara-escrow | https://github.com/cardano-devx-hackathon/rizalarkana77__nusantara-escrow | dacffe39f9e8 | submission/dacffe39f9e8 | archived |  |
 | Robert Moore | https://github.com/iamrobertmoore/grant-budget-accounts | https://github.com/cardano-devx-hackathon/iamrobertmoore__grant-budget-accounts | 0b552ba8d138 | submission/0b552ba8d138 | archived |  |
 | Rocomotsu | https://github.com/comototsu/kratosland | https://github.com/cardano-devx-hackathon/comototsu__kratosland | d590bf6230b3 | submission/d590bf6230b3 | archived |  |
+| RotoVault | https://github.com/titus77arg/rotavault | https://github.com/cardano-devx-hackathon/titus77arg__rotavault | 6eb46591c9a6 | submission/6eb46591c9a6 | archived |  |
 | Runity | https://github.com/bri-dev25/devx-hackathon-2026 | https://github.com/cardano-devx-hackathon/bri-dev25__devx-hackathon-2026 | 87f73b975b9a | submission/87f73b975b9a | archived |  |
 | Ryugujiken | https://github.com/drakenkun81/arisan-vault | https://github.com/cardano-devx-hackathon/drakenkun81__arisan-vault | 1a163a1a62b4 | submission/1a163a1a62b4 | archived |  |
 | SAFI | https://github.com/tomasrex/safi | https://github.com/cardano-devx-hackathon/tomasrex__safi | d646e13e82e0 | submission/d646e13e82e0 | archived |  |
@@ -293,6 +295,7 @@ Every hackathon submission, forked at the deadline. `sha` is the judged commit; 
 | Tripwire | https://github.com/bennytimz/tripwire | https://github.com/cardano-devx-hackathon/bennytimz__tripwire | 27e7593316b2 | submission/27e7593316b2 | archived |  |
 | uniSerVity | https://github.com/kkklaugh/stake-to-perk | https://github.com/cardano-devx-hackathon/kkklaugh__stake-to-perk | fafa08e422cc | submission/fafa08e422cc | archived |  |
 | Usance | https://github.com/0xkinno/usance | https://github.com/cardano-devx-hackathon/0xkinno__usance | 80b211c64e42 | submission/80b211c64e42 | archived |  |
+| UTXORA | https://github.com/15agusgarcia/utxora | https://github.com/cardano-devx-hackathon/15agusgarcia__utxora | 6a6582222655 | submission/6a6582222655 | archived |  |
 | Vawltline | https://github.com/festusisaac/vawltline | https://github.com/cardano-devx-hackathon/festusisaac__vawltline | 474abb892f51 | submission/474abb892f51 | archived |  |
 | Verdict | https://github.com/oojae/verdict | https://github.com/cardano-devx-hackathon/oojae__verdict | c06ab059a19b | submission/c06ab059a19b | archived |  |
 | VestA11y | https://github.com/retrochiptuner/vest-a11y | https://github.com/cardano-devx-hackathon/retrochiptuner__vest-a11y | c9f2271ea90f | submission/c9f2271ea90f | archived |  |

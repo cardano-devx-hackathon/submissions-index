@@ -24,6 +24,18 @@
     "warnings": []
   },
   {
+    "team": "0x21",
+    "repo_url": "https://github.com/manoranjith-shankar/cardano-hackathon",
+    "fork_url": "https://github.com/cardano-devx-hackathon/manoranjith-shankar__cardano-hackathon",
+    "is_fork": true,
+    "sha": "14a30bad3e9687903eefd7d1060129d9f5b39ec03d97030c8df629c5ede8c526",
+    "tag": "submission/14a30bad3e96",
+    "final_form_ts": "2026-12-13T17:49:55Z",
+    "archived_at": "2026-12-13T20:38:52Z",
+    "status": "archived",
+    "warnings": []
+  },
+  {
     "team": "0xAvelin",
     "repo_url": "https://github.com/kangpenyet3/cardano-vesting",
     "fork_url": "https://github.com/cardano-devx-hackathon/kangpenyet3__cardano-vesting",
@@ -2810,6 +2822,18 @@
     "warnings": []
   },
   {
+    "team": "RotoVault",
+    "repo_url": "https://github.com/titus77arg/rotavault",
+    "fork_url": "https://github.com/cardano-devx-hackathon/titus77arg__rotavault",
+    "is_fork": true,
+    "sha": "6eb46591c9a6526f6fee382e046d80e5bc00ee0558ec1ddd52eb26ac1d5eddc3",
+    "tag": "submission/6eb46591c9a6",
+    "final_form_ts": "2026-12-13T17:57:19Z",
+    "archived_at": "2026-12-13T20:39:01Z",
+    "status": "archived",
+    "warnings": []
+  },
+  {
     "team": "Runity",
     "repo_url": "https://github.com/bri-dev25/devx-hackathon-2026",
     "fork_url": "https://github.com/cardano-devx-hackathon/bri-dev25__devx-hackathon-2026",
@@ -3466,6 +3490,18 @@
     "tag": "submission/80b211c64e42",
     "final_form_ts": "2026-12-13T16:53:29Z",
     "archived_at": "2026-12-13T19:10:40Z",
+    "status": "archived",
+    "warnings": []
+  },
+  {
+    "team": "UTXORA",
+    "repo_url": "https://github.com/15agusgarcia/utxora",
+    "fork_url": "https://github.com/cardano-devx-hackathon/15agusgarcia__utxora",
+    "is_fork": true,
+    "sha": "6a658222265558cd3f02673d77b9f0c6ed54ae4fea804e96cfb2d88d30c3ced2",
+    "tag": "submission/6a6582222655",
+    "final_form_ts": "2026-12-13T04:59:30Z",
+    "archived_at": "2026-12-13T20:38:28Z",
     "status": "archived",
     "warnings": []
   },
