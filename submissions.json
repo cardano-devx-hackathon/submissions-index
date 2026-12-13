@@ -114,7 +114,7 @@
     "is_fork": true,
     "sha": "5c4aa59bcbb756f4366b0084bf0845d3e722d521",
     "tag": "submission/5c4aa59bcbb7",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T19:18:02Z",
     "archived_at": "2026-12-13T19:25:10Z",
     "status": "archived",
     "warnings": []
@@ -582,7 +582,7 @@
     "is_fork": true,
     "sha": "e9199cebe5f9b956534c3b4657ac61e3c56ff4c9",
     "tag": "submission/e9199cebe5f9",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:46:40Z",
     "archived_at": "2026-12-13T19:22:06Z",
     "status": "archived",
     "warnings": []
@@ -1352,7 +1352,7 @@
     "is_fork": true,
     "sha": "9a0253f10cc645990a4fcc47c1e069cc312a9b32",
     "tag": "submission/9a0253f10cc6",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:13:27Z",
     "archived_at": "2026-12-13T19:28:55Z",
     "status": "archived",
     "warnings": []
@@ -2012,7 +2012,7 @@
     "is_fork": true,
     "sha": "e491e09addcf90f256728dfd9645a02d8ddae2fc",
     "tag": "submission/e491e09addcf",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:15:59Z",
     "archived_at": "2026-12-13T19:24:06Z",
     "status": "archived",
     "warnings": []
@@ -2264,7 +2264,7 @@
     "is_fork": true,
     "sha": "e6f9fbf5e712e8dc9d7ccf9216ee9ee3cadcaa13",
     "tag": "submission/e6f9fbf5e712",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T19:28:38Z",
     "archived_at": "2026-12-13T19:28:14Z",
     "status": "archived",
     "warnings": []
@@ -2480,7 +2480,7 @@
     "is_fork": true,
     "sha": "18e9d503293097c460b4dc1bf025b78e0c8ad8e6",
     "tag": "submission/18e9d5032930",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:56:01Z",
     "archived_at": "2026-12-13T19:21:50Z",
     "status": "archived",
     "warnings": []
@@ -2600,7 +2600,7 @@
     "is_fork": true,
     "sha": "32808c349531ec450d3bd033d2fc74f58034e6bc",
     "tag": "submission/32808c349531",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T18:25:36Z",
     "archived_at": "2026-12-13T19:24:46Z",
     "status": "archived",
     "warnings": []
@@ -2672,7 +2672,7 @@
     "is_fork": true,
     "sha": "f3d7829f584f546bf90f57077d1effada6eabeed",
     "tag": "submission/f3d7829f584f",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T20:00:48Z",
     "archived_at": "2026-12-13T19:28:06Z",
     "status": "archived",
     "warnings": []
@@ -2684,7 +2684,7 @@
     "is_fork": true,
     "sha": "c39a4bd8b3b4adcf7c76a4d24fdac4eb06e22fe5",
     "tag": "submission/c39a4bd8b3b4",
-    "final_form_ts": "2026-12-13T17:57:57Z",
+    "final_form_ts": "2026-12-13T18:58:46Z",
     "archived_at": "2026-12-13T19:17:09Z",
     "status": "archived",
     "warnings": []
@@ -2924,7 +2924,7 @@
     "is_fork": true,
     "sha": "a0f288a6cb8f1d3c518e5489ca3f3199763c989e",
     "tag": "submission/a0f288a6cb8f",
-    "final_form_ts": "2026-12-13T18:06:28Z",
+    "final_form_ts": "2026-12-13T19:39:47Z",
     "archived_at": "2026-12-13T20:06:03Z",
     "status": "archived",
     "warnings": []
@@ -3236,7 +3236,7 @@
     "is_fork": true,
     "sha": "99228183602086588c79552e47031e5a8e0c4a91",
     "tag": "submission/992281836020",
-    "final_form_ts": null,
+    "final_form_ts": "2026-12-13T19:41:46Z",
     "archived_at": "2026-12-13T19:24:38Z",
     "status": "archived",
     "warnings": []
